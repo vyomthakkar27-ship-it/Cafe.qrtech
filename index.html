@@ -136,8 +136,14 @@ section{padding:18px;min-width:0}
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute"><symbol id="lf" viewBox="0 0 64 64"><path d="M32 60V30M32 34C20 34 12 26 12 14c12 0 20 8 20 20zM32 28C32 16 40 8 52 8c0 12-8 20-20 20z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
-<div id="root"></div>
+<div id="root"><div class="hero ld"><svg class="lg"><use href="#lf"/></svg><h2>Loading…</h2></div></div>
 <div id="layer"></div>
+<script>
+function bad(m){var d=document.getElementById("root");if(d&&d.querySelector(".ld"))d.innerHTML='<div class="ld" style="padding:30px;font-family:sans-serif;color:#c33"><h2>Something went wrong</h2><p>'+String(m).replace(/</g,"&lt;")+'</p><p>Please send a screenshot of this message.</p></div>'}
+window.onerror=function(m,u,l){bad(m+" (line "+l+")")};
+window.addEventListener("unhandledrejection",function(e){bad(e.reason&&e.reason.message||e.reason)});
+setTimeout(function(){var d=document.getElementById("root");if(d&&d.querySelector(".ld"))bad("Still loading. Check your internet connection and refresh the page.")},10000);
+</script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 const SUPA_URL="https://zqqfyiwngiauaffntxuy.supabase.co",SUPA_KEY="sb_publishable_uiaYxlmwQTu1NJy-p7u93g_lALAinyB";
