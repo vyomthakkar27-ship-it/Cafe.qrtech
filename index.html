@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f6e6d8">
+<meta name="theme-color" content="#1f1410">
 <meta name="robots" content="noindex">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://zqqfyiwngiauaffntxuy.supabase.co">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234b4a25'/%3E%3Cpath d='M32 54V30M32 34C20 34 12 26 12 14c12 0 20 8 20 20zM32 28C32 16 40 8 52 8c0 12-8 20-20 20z' fill='none' stroke='%23f6e6d8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f1410'/%3E%3Cpath d='M32 54V30M32 34C20 34 12 26 12 14c12 0 20 8 20 20zM32 28C32 16 40 8 52 8c0 12-8 20-20 20z' fill='none' stroke='%23f6e6d8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <title>Cafe Ordering</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap">
 <style>
-:root{--bg:#f6e6d8;--card:#fcf2e9;--c2:#f2d9c0;--tx:#3a3822;--mut:#8a8068;--ac:#4b4a25;--on:#fbf3e8;--bd:#ebd3bc;--ok:#5d7a3a;--bad:#b5483a;--warn:#d99a4a;--side:#4b4a25;--sidetx:#f6e6d8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#1f1410;--card:#2b1d17;--c2:#3a281f;--tx:#f5e9dc;--mut:#b29a86;--ac:#d9a066;--on:#2a170d;--bd:#46332a;--ok:#8fbf7a;--bad:#e5806a;--warn:#e8b25a;--side:#150d0a;--sidetx:#f5e9dc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 Lora,Georgia,serif}
@@ -79,7 +79,7 @@ textarea{border-radius:16px;resize:none}
 .st:last-child::before{display:none}
 .st i{width:24px;height:24px;border-radius:50%;border:2px solid var(--bd);display:grid;place-items:center;font-style:normal;font-size:12px;background:var(--card);flex:none}
 .st.d,.st.n{color:var(--tx)}
-.st.d i{background:var(--ok);border-color:var(--ok);color:#fff}
+.st.d i{background:var(--ok);border-color:var(--ok);color:#12240c}
 .st.n i{background:var(--ac);border-color:var(--ac);color:var(--on)}
 .empty{text-align:center;color:var(--mut);padding:30px 10px}
 .safe{font-size:14px;color:var(--mut);background:var(--card);border:1px dashed var(--bd);border-radius:14px;padding:10px;margin:10px 0}
@@ -91,7 +91,7 @@ textarea{border-radius:16px;resize:none}
 .qty button{width:38px;height:38px;border-radius:50%;border:1px solid var(--bd);background:var(--card);font-size:20px}
 .toast{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 14px);transform:translateX(-50%);background:var(--ac);color:var(--on);padding:10px 18px;border-radius:22px;font-weight:600;z-index:20;text-align:center;max-width:90%}
 .bg{font-size:11px;font-weight:600;padding:3px 10px;border-radius:12px;background:var(--c2);margin-left:4px;white-space:nowrap}
-.bg.p,.bg.g{background:var(--ok);color:#fff}.bg.u{background:var(--bad);color:#fff}.bg.w{background:var(--warn);color:#2a1a00}.bg.t{background:var(--c2)}.bg.d{background:var(--ac);color:var(--on)}
+.bg.p,.bg.g{background:var(--ok);color:#12240c}.bg.u{background:var(--bad);color:#2a0f08}.bg.w{background:var(--warn);color:#2a1a00}.bg.t{background:var(--c2)}.bg.d{background:var(--ac);color:var(--on)}
 .row2{display:flex;gap:8px;flex-wrap:wrap}.row2>*{flex:1}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 ul{padding-left:18px;margin:6px 0}
@@ -137,7 +137,7 @@ section{padding:18px;min-width:0}
 .bars{display:flex;gap:2px;align-items:flex-end;height:70px}.bars i{flex:1;background:var(--ac);border-radius:2px}
 .rd{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--bad);margin-left:4px}
 @media(max-width:819px){.app{display:block}aside{flex-direction:row;overflow-x:auto;padding:10px;align-items:center;gap:4px}.brand,.live>:not(.sn){display:none}.brand{display:none}.live{margin:0}.sn{width:auto;white-space:nowrap;padding:9px 12px}.cols,.grid3,.two{grid-template-columns:1fr}.tr{grid-template-columns:44px 1fr 70px 80px}.tr>:nth-child(2),.tr>:nth-child(6){display:none}section{padding:12px}}
-@media print{aside,.kt,.noprint,#layer{display:none!important}.app{display:block}}
+@media print{aside,.kt,.noprint,#layer{display:none!important}.app{display:block}body{background:#fff!important;color:#000!important}.card{background:#fff!important;border-color:#ccc!important}.card h3,.card small{color:#000!important}}
 </style>
 </head>
 <body>
@@ -279,7 +279,7 @@ function series(L){
 function chart(S){const W=560,H=210,pl=46,pb=26,pt=10,n=S.v.length,nm=Math.max(100,Math.ceil(Math.max(...S.v)/100)*100),x=i=>pl+(n>1?i*(W-pl-12)/(n-1):0),y=v=>pt+(H-pt-pb)*(1-v/nm),st=Math.ceil(n/6);
  const pts=S.v.map((v,i)=>x(i)+","+y(v)).join(" ");
  return `<svg class="ch" viewBox="0 0 ${W} ${H}">${[0,.25,.5,.75,1].map(f=>`<line x1="${pl}" x2="${W-8}" y1="${y(nm*f)}" y2="${y(nm*f)}" stroke="var(--bd)"/><text x="${pl-6}" y="${y(nm*f)+4}" text-anchor="end" font-size="11" fill="var(--mut)">${Math.round(nm*f)}</text>`).join("")}<polyline points="${x(0)},${y(0)} ${pts} ${x(n-1)},${y(0)}" fill="var(--c2)" opacity=".6"/><polyline points="${pts}" fill="none" stroke="var(--ac)" stroke-width="2.5"/>${S.v.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="var(--ac)"/>${i%st===0?`<text x="${x(i)}" y="${H-6}" text-anchor="middle" font-size="11" fill="var(--mut)">${S.l[i]}</text>`:""}`).join("")}</svg>`}
-function donut(L){const G=[["New",["Pending"],"#d99a4a"],["Preparing",["Accepted","Preparing"],"#b9a14a"],["Ready",["Ready"],"#8a9a5b"],["Served",["Served"],"#4b4a25"]],t=L.length||1;let a=0;const st=[];
+function donut(L){const G=[["New",["Pending"],"#e8b25a"],["Preparing",["Accepted","Preparing"],"#d9a066"],["Ready",["Ready"],"#8fbf7a"],["Served",["Served"],"#8c6a4f"]],t=L.length||1;let a=0;const st=[];
  const rows=G.map(([n,s,c])=>{const k=L.filter(o=>s.includes(o.status)).length,p=k/t*100;st.push(`${c} ${a}% ${a+p}%`);a+=p;return `<div class="lg2"><i style="background:${c}"></i>${n}<b>${Math.round(p)}%</b></div>`}).join("");
  return `<div class="dn"><div class="ring" style="background:conic-gradient(${L.length?st.join(","):"var(--bd) 0 100%"})"><div><span><b>${L.length}</b>Total Orders</span></div></div><div>${rows}</div></div>`}
 const orow=o=>`<div class="tr" data-a="open" data-v="${o.id}"><b>#${o.id}</b><span>T${o.table_no}</span><span class="ell">${(o.items||[]).map(l=>esc(l.n)).join(", ")}</span><span>${R(o.total)}</span><span class="bg ${stc(o.status)}">${o.status}</span><small>${tm(o.created_at)}</small></div>`;
